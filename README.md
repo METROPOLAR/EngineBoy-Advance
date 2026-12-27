@@ -2,7 +2,7 @@
 
 **A no-code Game Boy Advance editor by METROPOLAR** · First public release · v0.2.0 · [MIT License](LICENSE)
 
-[**Launch the editor**](https://metropolar.github.io/EngineBoy-Advance/) · [**Download for USB**](https://github.com/METROPOLAR/EngineBoy-Advance/releases/download/v0.2.0/EngineBoy-Advance-USB.zip) · [Release files](https://github.com/METROPOLAR/EngineBoy-Advance/releases/tag/v0.2.0)
+[**Website**](https://metropolar.github.io/EngineBoy-Advance/) · [**Launch the editor**](https://metropolar.github.io/EngineBoy-Advance/EngineBoy-Advance.html) · [**Download for USB**](https://github.com/METROPOLAR/EngineBoy-Advance/releases/download/v0.2.0/EngineBoy-Advance-USB.zip) · [Release files](https://github.com/METROPOLAR/EngineBoy-Advance/releases/tag/v0.2.0)
 
 ![EngineBoy Advance, made by METROPOLAR. A wizard discovers the AI terminal in the forest.](assets/EngineBoy-Advance-Splash.png)
 
@@ -20,7 +20,9 @@ AI helped me build the engine. You don’t need an AI account, an API key or an 
 
 ## Try it in your browser
 
-[Open EngineBoy Advance](https://metropolar.github.io/EngineBoy-Advance/), click the splash screen and choose **Play**. Press **Z** to talk to Fern in the example game, *Willow & Tide*. Press **Esc** to return to the editor. Try changing Fern’s first line under **Events**, then press **Play** again to hear her typing sound and see your new dialogue.
+[Play the live demo](https://metropolar.github.io/EngineBoy-Advance/#demo) · [How to make a GBA game without coding](https://metropolar.github.io/EngineBoy-Advance/make-a-gba-game.html)
+
+[Open EngineBoy Advance](https://metropolar.github.io/EngineBoy-Advance/EngineBoy-Advance.html), click the splash screen and choose **Play**. Press **Z** to talk to Fern in the example game, *Willow & Tide*. Press **Esc** to return to the editor. Try changing Fern’s first line under **Events**, then press **Play** again to hear her typing sound and see your new dialogue.
 
 ## Take it anywhere on a USB stick
 
@@ -47,7 +49,7 @@ EngineBoy Advance is open-source software under the [MIT License](LICENSE). Copy
 
 **Can I sell my game?** Yes. You choose the terms for your own code, story, artwork and audio. You can keep your game source private. Follow the terms for any third-party material you use.
 
-**Do I need a credits screen?** No. The current [browser editor](https://metropolar.github.io/EngineBoy-Advance/) includes the MIT notice in its HTML and embeds it in unused space in every exported ROM for the included GBA runtime. This takes no space away from your game. If you distribute the original v0.2.0 downloads or games exported before this update, include a copy of [LICENSE](LICENSE) with them.
+**Do I need a credits screen?** No. The current [browser editor](https://metropolar.github.io/EngineBoy-Advance/EngineBoy-Advance.html) includes the MIT notice in its HTML and embeds it in unused space in every exported ROM for the included GBA runtime. This takes no space away from your game. If you distribute the original v0.2.0 downloads or games exported before this update, include a copy of [LICENSE](LICENSE) with them.
 
 The editor's Lucide and Feather icons retain their [original notices](src/lucide-LICENSE.txt). Those notices are included in the standalone HTML.
 
@@ -55,7 +57,7 @@ The editor's Lucide and Feather icons retain their [original notices](src/lucide
 
 The editor opens with a full-window pixel-art title screen. Click anywhere or press Enter, Space or Escape to skip it. The editor appears automatically after about three seconds. The image is embedded in the portable HTML and adds zero bytes to exported games.
 
-For static hosting, keep index.html and EngineBoy-Advance.html together in the published directory. The directory URL opens the same editor as the direct HTML link. All artwork is embedded, so the HTML works on its own offline as well. The original PNG is included in assets for rebuilding.
+For static hosting, publish the repository root. The website uses `index.html`, `make-a-gba-game.html`, `site/`, `assets/` and `Examples/`. The standalone editor still opens directly at `EngineBoy-Advance.html` and works offline with all its artwork embedded. Run `python3 site/build-demo.py` after changing the example, player or demo controls. The original PNG is included in assets for rebuilding.
 
 ## Desktop setup
 
