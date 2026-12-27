@@ -41,7 +41,7 @@ h1#title{font-size:clamp(76px,7.15vw,108px);letter-spacing:.006em;line-height:1.
 #title .spark{position:absolute;right:-.51em;width:.32em;height:.32em;top:.27em;animation:glow 3s ease-in-out infinite}
 #title .spark+.spark{top:.08em;right:-.69em;width:.15em;height:.15em;animation-delay:-1.6s}
 @keyframes glow{50%{opacity:.55;transform:scale(.82)}}
-.intro p{font-size:clamp(18px,1.39vw,21px);line-height:1.55;margin:0;color:#e0e6f9;max-width:min(24em,92%);text-shadow:0 2px 6px #000b}
+.intro p{text-wrap:balance;font-size:clamp(18px,1.39vw,21px);line-height:1.55;margin:0;color:#e0e6f9;max-width:min(24em,92%);text-shadow:0 2px 6px #000b}
 .intro strong{font:inherit;color:var(--mint);font-weight:bold}
 .buttons{gap:16px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-flex;position:relative;justify-content:center;gap:12px;min-height:58px;padding:13px 23px 16px;clip-path:var(--shape);border:none;font:normal clamp(16px,1.22vw,19px)/1.2 var(--pixel);letter-spacing:.01em;isolation:isolate;transition:transform .15s,filter .15s}
@@ -114,7 +114,7 @@ footer .bar>span a{color:var(--mint);font-family:monospace}
 .guide figcaption{font-size:15px;text-align:center;margin-top:20px;color:var(--soft)}
 .guide b{color:#fbf5e1}
 blockquote{border-left:4px solid var(--mint);background:#121d38;padding:20px 26px;margin:24px 0;font-family:monospace}
-@media(min-width:1800px){.hero .wrap{width:86%;max-width:1540px}.hero:after{background:linear-gradient(90deg,#090e2185 38%,transparent 53%)}}
+@media(min-width:1800px){.hero .wrap,header .bar,footer .bar,.features .wrap{width:86%;max-width:1540px}.hero:after{background:linear-gradient(90deg,#090e2185 38%,transparent 53%)}}
 @media(max-width:1150px){
  .wrap{width:90%}.hero .wrap{min-height:490px}.hero:after{background:linear-gradient(90deg,#080e21ae 0%,#080e2188 35%,transparent 57%)}.forest{object-position:60% center}
  .intro{padding-block:42px}.intro p{font-size:17px}.buttons{gap:12px}.btn{padding-inline:18px}
