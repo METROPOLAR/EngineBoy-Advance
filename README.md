@@ -1,6 +1,6 @@
 # EngineBoy Advance
 
-**A no-code Game Boy Advance editor by METROPOLAR** · First public release · v0.2.0
+**A no-code Game Boy Advance editor by METROPOLAR** · First public release · v0.2.0 · [MIT License](LICENSE)
 
 [**Launch the editor**](https://metropolar.github.io/EngineBoy-Advance/) · [**Download for USB**](https://github.com/METROPOLAR/EngineBoy-Advance/releases/download/v0.2.0/EngineBoy-Advance-USB.zip) · [Release files](https://github.com/METROPOLAR/EngineBoy-Advance/releases/tag/v0.2.0)
 
@@ -40,6 +40,16 @@ When you choose **Export GBA**, JavaScript checks the size of your game, convert
 | `EngineBoy-Advance.html` | Open the editor in your browser, even offline. |
 | `.engineboyadvance` | Keep editing your game, including imported artwork and audio. |
 | `.gba` | Play your exported game. [Try the example ROM](https://github.com/METROPOLAR/EngineBoy-Advance/releases/download/v0.2.0/Willow-and-Tide.gba). |
+
+## License
+
+EngineBoy Advance is open-source software under the [MIT License](LICENSE). Copyright © 2026 METROPOLAR. You can use, modify, distribute or sell the engine, including in closed-source projects. Keep the copyright and permission notice with copies or substantial portions of the software.
+
+**Can I sell my game?** Yes. You choose the terms for your own code, story, artwork and audio. You can keep your game source private. Follow the terms for any third-party material you use.
+
+**Do I need a credits screen?** No. The current [browser editor](https://metropolar.github.io/EngineBoy-Advance/) includes the MIT notice in its HTML and embeds it in unused space in every exported ROM for the included GBA runtime. This takes no space away from your game. If you distribute the original v0.2.0 downloads or games exported before this update, include a copy of [LICENSE](LICENSE) with them.
+
+The editor's Lucide and Feather icons retain their [original notices](src/lucide-LICENSE.txt). Those notices are included in the standalone HTML.
 
 ## Startup and web hosting
 
