@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willow &amp; Tide – Free GBA Homebrew Game and Editable Project</title>
+<meta name="description" content="Play a short Game Boy Advance quest in your browser, download the GBA ROM and see how a single switch connects a key chest to a locked door in EngineBoy Advance.">
+<meta name="author" content="METROPOLAR">
+<meta name="theme-color" content="#090e21">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://metropolar.github.io/EngineBoy-Advance/willow-and-tide.html">
+<link rel="icon" href="site/pad.svg" type="image/svg+xml">
+<link rel="preload" href="site/willow.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site/style.css?v=8c9b7524">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EngineBoy Advance">
+<meta property="og:title" content="Willow &amp; Tide – Free GBA Homebrew Game and Editable Project">
+<meta property="og:description" content="Play a short Game Boy Advance quest in your browser, download the GBA ROM and see how a single switch connects a key chest to a locked door in EngineBoy Advance.">
+<meta property="og:url" content="https://metropolar.github.io/EngineBoy-Advance/willow-and-tide.html">
+<meta property="og:image" content="https://metropolar.github.io/EngineBoy-Advance/assets/EngineBoy-Advance-Splash.png">
+<meta property="og:image:width" content="1672">
+<meta property="og:image:height" content="941">
+<meta property="og:image:alt" content="A wizard holding a lantern discovers a friendly terminal in the forest. EngineBoy Advance by METROPOLAR.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Willow &amp; Tide – Free GBA Homebrew Game and Editable Project">
+<meta name="twitter:description" content="Play a short Game Boy Advance quest in your browser, download the GBA ROM and see how a single switch connects a key chest to a locked door in EngineBoy Advance.">
+<meta name="twitter:image" content="https://metropolar.github.io/EngineBoy-Advance/assets/EngineBoy-Advance-Splash.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Willow & Tide",
+  "url": "https://metropolar.github.io/EngineBoy-Advance/willow-and-tide.html",
+  "description": "Play a short Game Boy Advance quest in your browser, download the GBA ROM and see how a single switch connects a key chest to a locked door in EngineBoy Advance.",
+  "author": {
+    "@type": "Person",
+    "name": "METROPOLAR",
+    "url": "https://github.com/METROPOLAR"
+  },
+  "inLanguage": "en",
+  "genre": "Adventure",
+  "gamePlatform": [
+    "Game Boy Advance",
+    "Web browser"
+  ],
+  "applicationCategory": "GameApplication",
+  "isAccessibleForFree": true,
+  "image": "https://metropolar.github.io/EngineBoy-Advance/site/willow.png",
+  "screenshot": "https://metropolar.github.io/EngineBoy-Advance/site/fern.png",
+  "downloadUrl": "https://metropolar.github.io/EngineBoy-Advance/Examples/Willow-and-Tide.gba",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "EUR"
+  }
+}</script>
+<style>
+#demo{padding-block:clamp(38px,6vw,82px);gap:5%}
+#demo h1{font-size:clamp(35px,4.7vw,68px);color:#ffdd85;margin:18px 0;letter-spacing:-.03em}
+#demo .links a{margin:0}
+.quest{border-top:1px solid var(--line);padding-top:2rem}
+.quest figure{max-width:672px}
+.quest .map{position:relative}
+.quest .pin{position:absolute;transform:translate(-50%,-115%);width:1.55em;line-height:1.55;text-align:center;font:bold clamp(12px,2vw,18px)/1.55 monospace;background:var(--sun);color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+.quest .pin::after{content:"";position:absolute;top:98%;left:50%;transform:translateX(-50%);border:.33em solid transparent;border-top-color:var(--sun)}
+.quest h2:first-child{margin-top:0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+ <a class="brand" href="./" aria-label="EngineBoy Advance home"><img src="site/pad.svg" width="42" height="35" alt="">EngineBoy<span>Advance</span></a>
+ <nav aria-label="Main"><a href="./#features">Features</a><a href="#demo">Live demo</a><a href="make-a-gba-game.html">Quick start</a><a href="./#faq">FAQ</a></nav>
+ <a class="github" href="https://github.com/METROPOLAR/EngineBoy-Advance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .6A11.55 11.55 0 0 0 8.35 23.1c.57.1.78-.25.78-.55v-2.16c-3.18.69-3.85-1.36-3.85-1.36-.52-1.32-1.28-1.67-1.28-1.67-1.04-.71.08-.7.08-.7 1.16.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.26.73-1.55-2.54-.29-5.22-1.27-5.22-5.66 0-1.25.45-2.27 1.18-3.07-.12-.29-.51-1.45.12-3.03 0 0 .96-.31 3.15 1.17a11 11 0 0 1 5.73 0C17.07 5.19 18.03 5.5 18.03 5.5c.63 1.58.24 2.74.12 3.03.73.8 1.18 1.82 1.18 3.07 0 4.4-2.68 5.37-5.24 5.65.41.36.78 1.05.78 2.13v3.17c0 .31.21.66.79.55A11.55 11.55 0 0 0 12 .6z"/></svg>GitHub<svg class="out" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1h11v11h-2V5L3 15l-2-2L11 3H4z"/></svg></a>
+</div></header>
+<main id="main">
+<section class="wrap split" id="demo" aria-labelledby="game-title">
+ <div>
+  <div class="eyebrow"><i></i>Free GBA homebrew game</div>
+  <h1 id="game-title">Willow &amp; Tide</h1>
+  <p>The door to Beacon House is locked. Somewhere along the river, a brass key has washed ashore. Talk to Fern and find a way inside.</p>
+  <p>Play this short quest here with the arrow keys and <kbd>Z</kbd> or the on-screen controls. To play on a Game Boy Advance, put the ROM on a compatible flash cartridge.</p>
+  <div class="links"><a href="Examples/Willow-and-Tide.gba" download>Download GBA ROM ↓</a><a href="Examples/Willow-and-Tide.engineboyadvance" download>Get editable project ↓</a></div>
+ </div>
+ <div class="console" id="console">
+  <div class="bezel"><div class="display">
+   <img id="still" fetchpriority="high" src="site/willow.png" alt="Willowbank with Fern and the player near a wooden bridge" width="240" height="160">
+   <canvas id="screen" width="240" height="160" tabindex="0" hidden aria-label="Willow and Tide. Arrow keys move. Z interacts. Escape stops."></canvas>
+   <button id="begin" class="btn launch" hidden><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M2 1h2v1h2v1h2v1h2v1h2v1h2v1h2v2h-2v1h-2v1h-2v1H8v1H6v1H4v1H2z"/></svg>Play demo</button>
+  </div></div>
+  <div id="controls" hidden>
+   <div class="pad"><button data-key="arrowup" aria-label="Up">▲</button><button data-key="arrowleft" aria-label="Left">◀</button><button data-key="arrowdown" aria-label="Down">▼</button><button data-key="arrowright" aria-label="Right">▶</button></div>
+   <button id="end">Stop</button><button class="talk" data-key="z" aria-label="Action">A</button>
+  </div>
+  <div class="keys"><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd> Move <kbd>Z</kbd> Talk <kbd>Esc</kbd> Stop</div>
+  <div class="sr" id="speech" aria-live="polite"></div>
+ </div>
+</section>
+<article class="wrap guide quest">
+<h2>Which file do I need?</h2>
+<p><b>To play</b>, open the <b>.gba</b> file in a GBA emulator such as mGBA or on your handheld. Move with the D-pad and press <b>A</b> to interact. Press <b>Start</b> while standing still to save on the ROM version.</p>
+<p><b>To change the game</b>, open <a href="./EngineBoy-Advance.html" target="_blank" rel="noopener">EngineBoy Advance</a> in a desktop browser. Save any work you have open first. Choose <b>Open</b> and select the <b>.engineboyadvance</b> project. Both maps, the characters and their events are ready to edit.</p>
+<details><summary>Stuck in Willowbank? Show the route</summary>
+<p>Face Fern and talk to her. From your starting tile, go right once and down twice. Face down and interact with the chest. Walk back to the path, cross the bridge and face the door of the blue-roofed house from below. Go inside and talk to the Keeper.</p>
+</details>
+<h2>How the locked door works</h2>
+<p>The key is one switch named <b>Brass key</b>. It starts off. Two events on opposite banks of the river read the same switch. Open <b>Events</b> in Willowbank and select each location to see the actions.</p>
+<figure><div class="map"><img src="site/willowbank.png" loading="lazy" width="336" height="224" alt="Willowbank map. Fern is west of the bridge, the key chest is on the west bank and the Beacon door is on the east bank.">
+<span class="pin" aria-hidden="true" style="left:35.71%;top:53.57%">1</span>
+<span class="pin" aria-hidden="true" style="left:40.48%;top:67.86%">2</span>
+<span class="pin" aria-hidden="true" style="left:78.57%;top:32.14%">3</span></div>
+<figcaption>Willowbank in the map editor. Coordinates start at (0, 0) in the upper left.</figcaption></figure>
+<ol>
+<li><b>Fern (7, 7)</b> gives the clue. Her dialogue leaves the switch alone, so a player who already knows the route can head straight for the chest.</li>
+<li><b>Key chest (8, 9)</b> plays a sound and reveals the key on the first visit. It turns the switch on. Check it again and the chest is empty.</li>
+<li><b>Beacon door (16, 4)</b> shows a locked message when the switch is off. When it’s on, the door transfers the player to Beacon House at (7, 7).</li>
+</ol>
+<h2>Give the player a second clue</h2>
+<p>Try changing the locked message on the Beacon door to <em>“A glint of brass by the river…”</em> Keep the condition before the message. In this editor each condition affects only the next action, so the transfer needs its own condition too.</p>
+<p>Choose <b>Save event</b> and test the door once before collecting the key and once after. When both paths work, save your project and choose <b>Export GBA</b> to build your own ROM.</p>
+<div class="links"><a href="./">Explore the free GBA engine</a><a href="make-a-gba-game.html">Make your first GBA game →</a></div>
+</article>
+<script src="site/demo.js" defer></script>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="./" aria-label="EngineBoy Advance home"><img src="site/pad.svg" width="42" height="35" alt="">EngineBoy<span>Advance</span></a><span>Made by <a href="https://github.com/METROPOLAR">METROPOLAR</a></span>
+<div><a href="https://github.com/METROPOLAR/EngineBoy-Advance/releases">Releases</a><a href="https://github.com/METROPOLAR/EngineBoy-Advance/issues">Report a bug</a><a href="https://github.com/METROPOLAR/EngineBoy-Advance/blob/main/LICENSE">MIT License</a></div>
+</div></footer>
+</body></html>

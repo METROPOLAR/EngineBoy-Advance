@@ -1,8 +1,10 @@
 # EngineBoy Advance
 
-**A no-code Game Boy Advance editor by METROPOLAR** · First public release · v0.2.0 · [MIT License](LICENSE)
+**A free, open-source GBA engine and no-code Game Boy Advance game maker by METROPOLAR** · First public release · v0.2.0 · [MIT License](LICENSE)
 
 [**Website**](https://metropolar.github.io/EngineBoy-Advance/) · [**Launch the editor**](https://metropolar.github.io/EngineBoy-Advance/EngineBoy-Advance.html) · [**Download for USB**](https://github.com/METROPOLAR/EngineBoy-Advance/releases/download/v0.2.0/EngineBoy-Advance-USB.zip) · [Release files](https://github.com/METROPOLAR/EngineBoy-Advance/releases/tag/v0.2.0)
+
+[**Make your first GBA game**](https://metropolar.github.io/EngineBoy-Advance/make-a-gba-game.html) · [Play Willow & Tide and explore its quest map](https://metropolar.github.io/EngineBoy-Advance/willow-and-tide.html) · [EngineBoy Advance on itch.io](https://metropolar.itch.io/engineboy-advance)
 
 ![EngineBoy Advance, made by METROPOLAR. A wizard discovers the AI terminal in the forest.](assets/EngineBoy-Advance-Splash.png)
 
