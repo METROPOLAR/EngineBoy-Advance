@@ -5,7 +5,15 @@ const html = fs.readFileSync('EngineBoy-Advance.html','utf8')
 const controller = html.split('<script id="startup-controller">')[1].split('</script>')[0]
 const art = Buffer.from(html.match(/id="startup-art" src="data:image\/png;base64,([^"]+)"/)[1],'base64')
 assert.deepEqual(art,fs.readFileSync('assets/EngineBoy-Advance-Splash.png'))
-assert(fs.readFileSync('index.html','utf8').includes('url=./EngineBoy-Advance.html'))
+const home=fs.readFileSync('index.html','utf8')
+assert(!home.includes('http-equiv="refresh"'))
+assert(home.includes('href="./EngineBoy-Advance.html"'))
+assert(home.includes('download="EngineBoy-Advance.html"'))
+assert(home.includes('href="make-a-gba-game.html"'))
+assert(home.includes('id="demo"'))
+assert(home.includes('href="site/pad.svg"'))
+assert(home.includes('src="site/demo.js"'))
+assert(fs.existsSync('site/demo.js'))
 function run(mode, reduced=false) {
  const listeners={},timeouts=new Map(),classes=new Set()
  const on=(key,fn)=>listeners[key]=fn
